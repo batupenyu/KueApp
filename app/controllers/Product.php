@@ -22,8 +22,8 @@ class Product extends Controller {
                 'name' => sanitize($_POST['name']),
                 'description' => sanitize($_POST['description']),
                 'category_id' => !empty($_POST['category_id']) ? $_POST['category_id'] : null,
-                'price' => str_replace(',', '', $_POST['price']),
-                'cost' => str_replace(',', '', $_POST['cost']),
+                'price' => str_replace(['.', ','], '', $_POST['price']),
+                'cost' => str_replace(['.', ','], '', $_POST['cost']),
                 'is_active' => isset($_POST['is_active']) ? 1 : 0
             ];
 
@@ -54,8 +54,8 @@ class Product extends Controller {
                 'name' => sanitize($_POST['name']),
                 'description' => sanitize($_POST['description']),
                 'category_id' => !empty($_POST['category_id']) ? $_POST['category_id'] : null,
-                'price' => str_replace(',', '', $_POST['price']),
-                'cost' => str_replace(',', '', $_POST['cost']),
+                'price' => str_replace(['.', ','], '', $_POST['price']),
+                'cost' => str_replace(['.', ','], '', $_POST['cost']),
                 'is_active' => isset($_POST['is_active']) ? 1 : 0
             ];
 

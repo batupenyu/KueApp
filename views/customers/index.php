@@ -29,7 +29,7 @@
                         <td><?= htmlspecialchars($c['phone']) ?></td>
                         <td><?= htmlspecialchars($c['email'] ?? '-') ?></td>
                         <td><?= htmlspecialchars($c['city'] ?? '-') ?></td>
-                        <td><span class="badge bg-info"><?= $c['Loyalty_points'] ?> poin</span></td>
+                        <td><span class="badge bg-info"><?= $c[' Loyalty_points'] ?? $c['loyalty_points'] ?? 0 ?> poin</span></td>
                         <td>
                             <a href="<?= BASE_URL ?>customer/edit/<?= $c['id'] ?>" class="btn btn-sm btn-outline-primary">
                                 <i class="bi bi-pencil"></i>

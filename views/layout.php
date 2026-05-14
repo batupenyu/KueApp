@@ -341,9 +341,6 @@
             </div>
 
             <div class="user-info">
-                <div class="user-avatar d-none d-sm-block">
-                    <?= strtoupper(substr($_SESSION['full_name'] ?? 'U', 0, 1)) ?>
-                </div>
                 <div class="d-none d-sm-block text-end">
                     <div class="fw-bold"><?= htmlspecialchars($_SESSION['full_name'] ?? 'User') ?></div>
                     <small class="text-muted"><?= ucfirst($_SESSION['role'] ?? '') ?></small>

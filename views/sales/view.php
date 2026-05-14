@@ -81,7 +81,7 @@
                 <?php if ($customer['address']): ?>
                     <p><?= nl2br(htmlspecialchars($customer['address'])) ?></p>
                 <?php endif; ?>
-                <p><strong>Poin: <?= $customer['Loyalty_points'] ?></strong></p>
+                <p><strong>Poin: <?= $customer[' Loyalty_points'] ?? $customer['loyalty_points'] ?? 0 ?></strong></p>
             </div>
         </div>
 

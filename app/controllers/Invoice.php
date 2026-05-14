@@ -46,7 +46,7 @@ class Invoice extends Controller {
         }
 
         if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-            $amount = str_replace(',', '', $_POST['amount']);
+            $amount = str_replace(['.', ','], '', $_POST['amount']);
             $paymentMethod = $_POST['payment_method'];
             $paymentDate = $_POST['payment_date'];
             $reference = sanitize($_POST['reference']);
@@ -74,16 +74,13 @@ class Invoice extends Controller {
 
                 // Update invoice
                 $newPaid = $invoice['paid_amount'] + $amount;
-                $status = 'paid';
-                if ($newPaid < $invoice['total']) {
-                    $status = 'partial';
-                }
+                $paymentStatus = ($newPaid >= $invoice['total']) ? 'paid' : 'partial';
+                $invoiceStatus = ($newPaid >= $invoice['total']) ? 'paid' : 'sent';
 
                 $this->model->update($id, ['paid_amount' => $newPaid]);
 
-                // Update invoices table status
                 $this->pdo->prepare("UPDATE invoices SET status = ? WHERE id = ?")
-                    ->execute([$status, $id]);
+                    ->execute([$invoiceStatus, $id]);
 
                 $this->pdo->commit();
                 $this->logActivity('payment', 'invoice', $id, "Payment received: $paymentNumber");

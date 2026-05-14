@@ -33,7 +33,7 @@ CREATE TABLE `customers` (
   `phone` varchar(20) NOT NULL,
   `address` text DEFAULT NULL,
   `city` varchar(50) DEFAULT NULL,
-  ` Loyalty_points` int(11) DEFAULT 0,
+  `loyalty_points` int(11) DEFAULT 0,
   `created_at` timestamp DEFAULT CURRENT_TIMESTAMP,
   PRIMARY KEY (`id`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
