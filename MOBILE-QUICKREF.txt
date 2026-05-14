@@ -1,0 +1,101 @@
+╔═══════════════════════════════════════════════════════════╗
+║          🎂 CakeERP - Android Mobile Quick Card          ║
+╚═══════════════════════════════════════════════════════════╝
+
+📱 ACCESS FROM ANDROID
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1: Start Server (on PC)
+  → Double-click: start-server.bat
+  → OR run: php -S localhost:8000
+
+STEP 2: Get Your IP (on PC)
+  → Open CMD, type: ipconfig
+  → Copy IPv4 address (e.g., 192.168.1.50)
+
+STEP 3: Open on Android
+  → Chrome browser
+  → Type: http://192.168.1.50:8000
+  → Login: admin / admin123
+
+STEP 4: Install as App (Optional)
+  → Chrome menu (⋮)
+  → "Add to Home screen"
+  → Open from home screen icon!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔧 TROUBLESHOOTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❌ "Site can't be reached"
+   → Run as Admin: netsh advfirewall firewall add rule
+      name="PHP Server" dir=in action=allow protocol=TCP localport=8000
+   → Ensure same WiFi network
+
+❌ "Styles not loading"
+   → First load needs internet (Bootstrap CDN)
+   → After first load, works offline
+
+❌ "Cannot install PWA"
+   → Chrome menu → "Add to Home screen" (manual)
+   → Works automatically on localhost
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 MOBILE FEATURES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Dashboard with stats
+✅ Product management
+✅ Inventory tracking
+✅ Sales orders
+✅ Purchase orders
+✅ Invoicing & payments
+✅ Production logging
+✅ Reports (sales, finance, inventory)
+✅ Offline mode (cached)
+✅ PWA installable
+✅ Touch-optimized UI
+✅ Real-time sync
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 DOCUMENTATION FILES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MOBILE.md                  - Complete mobile guide
+ANDROID-QUICKSTART.md      - 30-second setup
+MOBILE-TESTING.md          - Testing checklist
+MOBILE-SUMMARY.md          - Technical summary
+MOBILE-CHANGES.md          - Implementation details
+
+Mobile helper page:
+  → http://localhost:8000/mobile-setup.php
+  (Auto-detects your IP, shows QR code future)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 QUICK TEST
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Server running? → Check PHP process in Task Manager
+2. Database OK? → http://localhost:8000/login loads
+3. Mobile access? → Phone Chrome → http://YOUR-IP:8000
+4. Login works? → admin / admin123
+5. Touch OK? → Buttons respond to taps
+6. Install? → Chrome menu → Add to Home screen
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🆘 EMERGENCY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Server stopped? → Run start-server.bat
+DB issues? → Run php install.php
+Can't connect? → Check firewall port 8000
+Forgot password? → MySQL: UPDATE users SET password='...' WHERE username='admin';
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎉 You're ready to manage your cake business from anywhere!

@@ -1,0 +1,52 @@
+{
+    "name": "Cake ERP - POS & Inventory Management",
+    "description": "Sistem ERP lengkap untuk usaha kue dan kafe dengan manajemen produk, stok, penjualan, pembelian, dan laporan",
+    "techStack": {
+        "language": "PHP 8.x",
+        "framework": "Custom MVC",
+        "database": "MySQL 8.0+",
+        "frontend": "Bootstrap 5.3 + jQuery",
+        "assets": [
+            "Bootstrap CSS/JS",
+            "Bootstrap Icons"
+        ]
+    },
+    "setup": {
+        "requirements": [
+            "PHP >= 8.0",
+            "MySQL >= 8.0",
+            "Apache/Nginx web server"
+        ],
+        "steps": [
+            "1. Import database/schema.sql ke MySQL",
+            "2. Konfigurasi database di config/database.php",
+            "3. Set BASE_URL di index.php sesuai domain",
+            "4. Akses aplikasi di http://localhost/"
+        ]
+    },
+    "defaultCredentials": {
+        "username": "admin",
+        "password": "admin123",
+        "role": "admin"
+    },
+    "modules": [
+        "Dashboard dengan statistik real-time",
+        "Manajemen Produk & Kategori",
+        "Manajemen Bahan Baku & Stok",
+        "Bill of Materials (Resep)",
+        "Purchase Orders (PO)",
+        "Goods Receipt & Stock In",
+        "Sales Orders (SO)",
+        "Invoicing & Payments",
+        "Production Recording",
+        "Laporan Penjualan, Keuangan, Inventory, Produksi",
+        "Multi-user dengan role-based access",
+        "Audit logging"
+    ],
+    "configuration": {
+        "uploadPath": "uploads/",
+        "currency": "IDR",
+        "dateFormat": "d/m/Y",
+        "maxFileSize": "2MB"
+    }
+}
